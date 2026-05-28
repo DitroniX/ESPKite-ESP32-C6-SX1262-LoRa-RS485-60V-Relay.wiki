@@ -1,4 +1,4 @@
-Two variants of **ESPKite **are available. 
+Two variants of **ESPKite** are available. 
 
 <ul>
  	<li><strong>E22-900M22S SX1262</strong> - Which covers <strong>850 MHz through to 930 MHz</strong></li>
