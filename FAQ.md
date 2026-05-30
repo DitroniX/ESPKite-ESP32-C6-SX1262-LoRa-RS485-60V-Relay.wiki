@@ -1,3 +1,4 @@
+
 # Welcome to the **ESPKite** FAQ
 
 ![ESPKite Family](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20Family%20-%20Feature.png)
@@ -7,8 +8,6 @@
 ESPKite can be power from 5 to 60V DC.
 
 The board can also be powered simultaneously from the Type C USB.
-
-## What is the DC range the ESPKite can be powered from?
 
 ## Can I monitor the DC input voltage?
 
