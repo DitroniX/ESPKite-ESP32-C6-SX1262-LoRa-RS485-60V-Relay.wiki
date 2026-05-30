@@ -45,6 +45,8 @@ Yes, you can either receive or transmit from either RS485 or LoRa.  Bridging the
 
 Yes, using the 12W way JST 1mm header, you have access to power and I2C.  
 
+Using the 6W way JST 1mm header, you have access to power and SPI.  
+
 You could always use the optional [User Display Panel](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD).
 
 ## Can I fit a MicroSD to ESPKite?
