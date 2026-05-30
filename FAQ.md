@@ -7,7 +7,15 @@
 
 ESPKite can be power from 5 to 60V DC.
 
-The board can also be powered simultaneously from the Type C USB.
+## Can I power ESPKite from USB, whilst developing code?
+
+The board can be powered simultaneously from the Type C USB, and/or external DC.  Both supplies are Schottky diode protected.
+
+## Can I power ESPKite from 3V3?
+
+All devices run from 3V3, so you could power the board from 3V3 directly, through either JST 1mm header.
+
+Note: Be careful as powering 3V3 directly gives no protection to voltages or polarity.
 
 ## Can I monitor the DC input voltage?
 
