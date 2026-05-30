@@ -77,7 +77,7 @@ Although it is capable of up to 250V AC, keeping voltages low, or using DC, is a
 
 ## Are the mounting holes isolated?
 
-Yes, all mounting holes are isolated from the boars ground.
+Yes, all mounting holes are isolated from the boards ground.
 
 
 
