@@ -35,6 +35,10 @@ Relays/blob/main/Datasheets%20and%20Information/ESPKite%20Pin%20Matrix.png)
 
 External GPIO GP15
 
+### RELAY
+
+* Relay GP12
+
 ### LEDs
 
 * LED RED GP22
@@ -43,6 +47,10 @@ External GPIO GP15
 ### Expansion Interface
 
 * GPIO GP2
+
+### Expansion SPI
+
+* External CS GP13
 
 
 
