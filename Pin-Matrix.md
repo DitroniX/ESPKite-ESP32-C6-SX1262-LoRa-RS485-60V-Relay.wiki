@@ -1,1 +1,0 @@
-![ESPKite Pin Matrix](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relays/blob/main/Datasheets%20and%20Information/ESPKite%20Pin%20Matrix.png)

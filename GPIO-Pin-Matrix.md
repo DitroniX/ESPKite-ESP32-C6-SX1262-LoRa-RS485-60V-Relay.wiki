@@ -1,0 +1,50 @@
+## ESPKite GPIO Pin Matrix
+
+![ESPKite Pin Matrix](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-
+Relays/blob/main/Datasheets%20and%20Information/ESPKite%20Pin%20Matrix.png)
+
+### SPI
+
+* MOSO GP18
+* MISO GP20
+* SCLK GP19
+
+### I2C
+
+* SDA GP6
+* SCL GP7
+
+### RS485
+
+* RXD GP4
+* TXD GP5
+* RX Enable GP23
+
+### LoRa SX1262 
+
+* CS GP1
+* BUSY GP3
+* INT GP1
+* NRST GP21
+
+### ADC
+
+* ADC/DCV GP0
+
+### GPIO
+
+External GPIO GP15
+
+### LEDs
+
+* LED RED GP22
+* LED GREEN GP8
+
+### Expansion Interface
+
+* GPIO GP2
+
+
+
+
+
