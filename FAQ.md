@@ -79,6 +79,10 @@ Although it is capable of up to 250V AC, keeping voltages low, or using DC, is a
 
 Yes, all mounting holes are isolated from the boards ground.
 
+## Can I use the ESPKite RS485 as a slave/secondary, rather than a master?
+
+Yes, a PCB jumper is provided to easily enable, or disable, the 120R termination load.
+
 
 
 
