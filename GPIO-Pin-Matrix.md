@@ -22,7 +22,7 @@ Relays/blob/main/Datasheets%20and%20Information/ESPKite%20Pin%20Matrix.png)
 
 ### LoRa SX1262 
 
-* CS GP1
+* CS GP14
 * BUSY GP3
 * INT GP1
 * NRST GP21
