@@ -4,7 +4,7 @@
 
 ### SPI
 
-* MOSO GP18
+* MOSI GP18
 * MISO GP20
 * SCLK GP19
 
