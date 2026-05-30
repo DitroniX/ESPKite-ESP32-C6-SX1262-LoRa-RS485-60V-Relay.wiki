@@ -91,6 +91,29 @@ Yes, all mounting holes are isolated from the boards ground.
 
 Yes, a PCB jumper is provided to easily enable, or disable, the 120R termination load.
 
+## Can I detect TX (PTT), for an external RF Power Amplifier?
+
+Yes, two solder pads are provided on the PCB underside, which are TX Enable and Ground.
+
+This output mirrors the TX Blue LED.   Voltage/Logic Level is 3V3.
+
+## Can I use a tactile button as a LoRa Test button?
+
+Yes, the user button is connected to GP9 and can be easily software detected to enable any desired user function.
+
+## Do I need a UART to flash the board?
+
+The ESPKite, as are all my boards, has a standard USB-UART SDK interface on the board. ESD protected CH343P. 
+
+So you can just plug in to a computer and it will give you a COM port and auto flashing (No buttons needed to be pressed).
+
+
+
+
+
+
+
+
 
 
 
