@@ -5,7 +5,7 @@
 
 ## What is the DC range the ESPKite can be powered from?
 
-ESPKite can be power from 5 to 60V DC.
+ESPKite can be powered from a voltage range, 5V through to 60V, with maximum voltage of 75V DC.
 
 ## Can I power ESPKite from USB, whilst developing code, or in the field?
 
