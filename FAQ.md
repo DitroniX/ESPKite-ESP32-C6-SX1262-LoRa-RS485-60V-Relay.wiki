@@ -1,0 +1,53 @@
+# Welcome to the **ESPKite** FAQ
+
+![ESPKite Family](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20Family%20-%20Feature.png)
+
+## What is the DC range the ESPKite can be powered from?
+
+ESPKite can be power from 5 to 60V DC.
+
+The board can also be powered simultaneously from the Type C USB.
+
+## What is the DC range the ESPKite can be powered from?
+
+## Can I monitor the DC input voltage?
+
+Yes, the ADC DC voltage is monitored via the ADC0 within the ESP32-C6.
+
+## Can I see when the LoRa transmitter is operating?
+
+Yes, a TX LED is provided.  This is Blue when TX.
+
+## Can I use the Wi-Fi as well as LoRa?
+
+Yes, an UF.L MHF3 connector is on the ESP32-C6.  So using a MHF3 to SMA Pigtail, you can easily add Wi-Fi.
+
+## Can I use Wi-Fi Only?
+
+Yes, You can easily just use the ESPKite on Wi-Fi, just by connecting a MHF3 to SMA Pigtail.  A PCB Jumper is provided to completely disable LoRa.
+
+## When developing LoRa applications, can I disable the LoRa TX?
+
+Yes, a PCB Jumper is provided to completely enable/disable LoRa.  It effectively is inline with the 3V3 to the SX2162.
+
+## Can the RS-485 be used to monitor an external device and send the results out via LoRa?
+
+Yes, you can either receive or transmit from either RS485 or LoRa.  Bridging the two in code.
+
+## Can I fit a display to ESPKite?
+
+Yes, using the 12W way JST 1mm header, you have access to power and I2C.  
+
+You could always use the optional [User Display Panel](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD).
+
+## Can I fit a MicroSD to ESPKite?
+
+Yes, using the 6 way JST 1mm header, you have access to power and SPI.  
+
+You could always use the optional [User Display Panel](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD).
+
+
+
+
+
+
