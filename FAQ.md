@@ -55,6 +55,32 @@ Yes, using the 6 way JST 1mm header, you have access to power and SPI.
 
 You could always use the optional [User Display Panel](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD).
 
+## What is the JST Connector Specifications?
+
+Both JST connectors are 1mm SH. 6 Way and 12 way.
+
+## Is the SMA standard, or Reverse SMA?
+
+The SMA is standard SMA Female (i.e. socket).
+
+## What is the current rating of the Relay?
+
+The Relay is 3A maximum, 30V DC or 250V AC.
+
+Multi-PCB layers are used to connect the relay to the terminal block.
+
+## Is the relay Galvanically Isolated?
+
+Yes, the relay is Galvanically Isolated.
+
+Although it is capable of up to 250V AC, keeping voltages low, or using DC, is always advisable.
+
+## Are the mounting holes isolated?
+
+Yes, all mounting holes are isolated from the boars ground.
+
+
+
 
 
 
