@@ -95,7 +95,7 @@ Yes, a PCB jumper is provided to easily enable, or disable, the 120R termination
 
 Yes, two solder pads are provided on the PCB underside, which are TX Enable and Ground.
 
-This output mirrors the TX Blue LED.   Voltage/Logic Level is 3V3.
+This output mirrors the TX Blue LED.   Voltage/Logic Level is 3V3 (High), on TX.
 
 ## Can I use a tactile button as a LoRa Test button?
 
