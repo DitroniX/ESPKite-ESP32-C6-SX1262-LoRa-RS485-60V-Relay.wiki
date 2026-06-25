@@ -19,6 +19,6 @@ The enclosures have an optional label fitted.   This is in the enclosure bag.
 
 A standard A4 Waterproof Clear Vinyl Sticker Paper Glossy Self-Adhesive for Laser Printers was used, should you wish to print your own.
 
-[[text](https://www.amazon.co.uk/dp/B01AGEHI2M?th=1)](https://www.amazon.co.uk/dp/B01AGEHI2M?th=1)
+[https://www.amazon.co.uk/dp/B01AGEHI2M?th=1](https://www.amazon.co.uk/dp/B01AGEHI2M?th=1)
 
 
