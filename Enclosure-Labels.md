@@ -2,6 +2,8 @@ The enclosures have an optional label fitted.   This is in the enclosure bag.
 
 ## Enclosure Examples
 
+![ESPKite ](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20868MHz%20433MHz.png)
+
 ![ESPKite Artwork](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20Enclosures%20with%20Both%20Labels.jpg)
 
 ![ESPKite Artwork](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20Enclosures%20with%20Label.jpg)
