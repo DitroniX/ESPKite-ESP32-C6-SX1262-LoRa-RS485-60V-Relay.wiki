@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 -   26-06-18 - In stock next week.
 
--   26-06-06 - Boards in Production.  Estimated availability end of June.
-
 ## Repository update history
+
+-   26-06-06 - Boards in Production.  Estimated availability end of June.
 
 -   26-05-30 - Boards will be available early June.  Initially the 868/915 version.
 
