@@ -1,3 +1,5 @@
+[Read the project updates](Updates).
+
 Welcome to the **ESPKite**, ESP32-C6, SX1262, LoRa, RS485, 5-60V, Relay Outputs wiki!
 
 _These pages are work in progress (May 2026)_
