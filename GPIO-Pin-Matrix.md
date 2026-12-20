@@ -51,7 +51,6 @@ External GPIO GP15
 
 * External CS GP13
 
+## Related board reference
 
-
-
-
+[Board devices and functions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
