@@ -3,9 +3,9 @@
 
 [Board devices and interfaces diagram](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Board-Devices-and-Functions)
 
-<a href="https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.pdf?v=d7fdb55dbcd4ca50" target="_blank" rel="noopener noreferrer">Printable PDF — ESPKite — A3 landscape</a>
+<a href="https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/4fb504d9dd0e2f66256535e8f5f7720f1ec816f5/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.pdf?v=d7fdb55dbcd4ca50" target="_blank" rel="noopener noreferrer">Printable PDF — ESPKite — A3 landscape</a>
 
-<a href="https://raw.githubusercontent.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/main/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.png?v=bf53bd9a0c867905" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/main/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.png?v=bf53bd9a0c867905" alt="ESPKite board devices and interfaces diagram" /></a>
+<a href="https://raw.githubusercontent.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/4fb504d9dd0e2f66256535e8f5f7720f1ec816f5/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.png?v=bf53bd9a0c867905" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/4fb504d9dd0e2f66256535e8f5f7720f1ec816f5/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.png?v=bf53bd9a0c867905" alt="ESPKite board devices and interfaces diagram" /></a>
 
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
