@@ -1,5 +1,17 @@
 # ESPKite schematic diagrams
 
+<!-- board-diagram:start -->
+## Graphical board overview
+
+[Board devices and interfaces diagram](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Board-Devices-and-Functions)
+
+<a href="https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.pdf?v=854c171dcd8e188b" target="_blank" rel="noopener noreferrer">Printable PDF — ESPKite — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/main/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.png?v=661bc36215317e13" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/main/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.png?v=661bc36215317e13" alt="ESPKite board devices and interfaces diagram" /></a>
+
+Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
+<!-- board-diagram:end -->
+
 <!-- schematic-pdf-table:start -->
 ## Schematic PDF downloads
 
@@ -17,18 +29,6 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 - SX1268 — 410 to 493 MHz
 
 <!-- schematic-pdf-table:end -->
-
-<!-- board-diagram:start -->
-## Graphical board overview
-
-[Board devices and interfaces diagram](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Board-Devices-and-Functions)
-
-<a href="https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.pdf?v=854c171dcd8e188b" target="_blank" rel="noopener noreferrer">Printable PDF — ESPKite — A3 landscape</a>
-
-<a href="https://raw.githubusercontent.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/main/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.png?v=661bc36215317e13" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/main/Datasheets%20and%20Information/Diagrams/espkite-Board-Devices-and-Interfaces-1.2606.105-r2.png?v=661bc36215317e13" alt="ESPKite board devices and interfaces diagram" /></a>
-
-Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
-<!-- board-diagram:end -->
 
 ## Related board reference
 
