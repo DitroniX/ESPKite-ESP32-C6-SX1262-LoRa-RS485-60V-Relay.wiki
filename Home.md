@@ -1,11 +1,9 @@
-[Read the project updates](Updates).
-
 Welcome to the **ESPKite**, ESP32-C6, SX1262, LoRa, RS485, 5-60V, Relay Outputs wiki!
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Jumper settings](https://docs.ditronix.net/projects/espkite/Overview-of-Connectors-and-Jumpers) · [FAQ](https://docs.ditronix.net/projects/espkite/FAQ) · [Board devices](https://docs.ditronix.net/projects/espkite/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions)
+[Jumper settings](https://docs.ditronix.net/projects/espkite/Overview-of-Connectors-and-Jumpers) · [FAQ](https://docs.ditronix.net/projects/espkite/FAQ) · [Board devices](https://docs.ditronix.net/projects/espkite/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/espkite/Updates) · [Discussions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions)
 <!-- /ditronix-guide-links -->
 
 _These pages are work in progress (May 2026)_
